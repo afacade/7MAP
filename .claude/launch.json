@@ -4,7 +4,10 @@
     {
       "name": "7map-storefront",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["server.py", "8000"],
+      "runtimeArgs": [
+        "server.py",
+        "8000"
+      ],
       "port": 8000
     }
   ]
